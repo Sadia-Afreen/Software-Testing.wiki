@@ -1,4 +1,4 @@
-Action	                       Allocated team member(s)	                                              Deadline
+Action	                       Allocated team member(s)	                                    
 Coding Standard	          Sadia Afreen  ,  Zannatul Ferdous, 
                               Rakiba Akter, Ismate Jahan	                                    
 
