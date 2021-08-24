@@ -1,0 +1,42 @@
+
+**# Donor Registration:**
+As a donor I would like to register myself as a donor so that all of my information with medical reports are added to the database and whenever needed, the blood bank can check my reports and call me easily.
+
+**# Patient Registration:**
+As a patient I would like to register myself as a patient so that all of my information with medical reports are added to the database. So whenever I will need blood, my information are available for further procedures and also I can check my reports, bills etc.
+
+**# Donor login: **
+As a donor I would like to login to my account so that I can see all my previous donations and future donation dates.
+
+**# Patient login:**
+As a patient I would like to login to my account so that I can see all my previous blood purchase bills , blood reports and available donor near me.
+
+**# Blood cross match and Report generation:**
+As a patient, I would prefer to have cross match test before blood transfusion to check for harmful  interactions  to blood materials  in patient’s  body so that could  learn if patient  is compatible with donor’s blood. The system makes sure the blood cross matching is done and it is safe for transfusion. The result of the crosshatch can be for example, no cell clumping or hemolysis, no agglutination should be observed and so on. After that a medical report is given which can be downloaded and printed or received by own. 
+
+**# Periodic subscription for blood: 
+As a customer, I would like to have a feature called Subscription for blood which is actually an   arrangement   for   providing   or   receiving   blood   transfusion   service   in   a   continuing   or periodic nature on a prepayment plan that is very helpful for the users who need blood frequently for example  patients of anemia, sickle cell disease, hemophilia, cancer, or kidney disease. With the subscription, user is notified about the availability of blood on times according to the prescribed duration of transfusion so that user gets rid of the hassle of searching blood routinely.
+
+**# Inventory and stock management : **
+As a user  I  would like to get search  and notify option where I can search for a particular blood group to find out the stock information and  get notification if the quantity of any particular blood group goes very low. In case of emergency I can easily find out from the database if needed group of blood is available in proper amount, then will do the further formalities and save time. 
+
+**# Discarding of expired unsuitable  blood :
+ **As a user  I  would like to get a feature so that I as well the staff will be notified before 2 days the blood gets expired. This helps to reduce the unsuitable blood at the proper time by giving reminder before 2 days. This ensures a secure system and helps  us to put trust in the system.
+
+**# Connect with other blood bank and hospital **:
+ As a user, I would like to use this feature. Because, I can search blood for particular patients in their critical situation. It can help us to find blood within time. blood banks collect blood and separate it into its various components so they can be used most effectively according to the needs of the patient. On the other hand, hospital also plays an important role in patient care. Transfusion-related errors have serious consequence for patients, including death. Proper identification of the patient and blood products is critical in avoiding such transfusion-related reactions. 
+
+**# Safe Delivery of blood :** 
+ as a user, I get help in this feature. safe delivery of blood is a most important part for users. In this feature, the delivery procedure must be recorded. Like Blood bank or any hospital can deliver blood timely without any problem.  So, I can easily find out the database of the procedure of safe delivery and it also helps us to find blood timely. when blood is issued from the blood bank, the time of issue must always be recorded. Blood should be issued in a cold box or insulated carrier which will keep the temperature under +10 °C. a carrier that will keep the temperature at between +20°C and +24 °C.so, Customers can get blood according to their needs
+
+**# Stuff Management:** 
+As a admin I  would like to add stuff management system in the database of the stuffs working in the blood bank. The database stores the necessary information such as name, id, work sector, salary, attendance, working period etc. The stuffs are very important part of any organization. To maintain the administration and security, it is necessary to collect and update the stuff database. 
+
+**#  Blood sales and purchase details :**
+As a admin I would like to add this feature of this specification of blood sales and purchase details  so that both the administration and users can know the blood stock and cost details.  The necessary information which are needed to know for these features are blood group, contact number ,cost, name etc.
+
+**# Blood Camp Organizing:**
+As a camp organizer I would like to have the access to add or create new event. It should include all the details of the events like date, venue, and time. There should be option to view the upcoming as well as past events to plan the further events accordingly. The Organizer could create user’s account and save the id to the database. I should be able to upload donor’s card. 
+
+**# Admin Login:**
+As an admin I would like to see a dashboard of the whole blood bank management, from which I can find all the information briefly. I also would like to have notification, search option, edit information, entry new data to the dashboard. Also, I need the option to have a secured system so that my user side stays protected.
