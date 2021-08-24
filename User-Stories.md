@@ -40,3 +40,8 @@ As a camp organizer I would like to have the access to add or create new event. 
 
 **# Admin Login:**
 As an admin I would like to see a dashboard of the whole blood bank management, from which I can find all the information briefly. I also would like to have notification, search option, edit information, entry new data to the dashboard. Also, I need the option to have a secured system so that my user side stays protected.
+
+Tracking & Maintaining Donor types, and Listing Eligibility:
+As a user I would like to track different types of donor according to my necessity. If any donor is not eligible in case of disease, availability etc., I would like to know those information as well. The proper maintenance and tracking system will be efficient for the service I would like to receive.
+Update Profile:
+As a user I would like a detailed option for updating profile. All the profile details such as name, password, address, payment detail, medical record, profile picture etc. should be available for update operation.
