@@ -1,20 +1,20 @@
 ****# Donor Registration:****
-As a donor I would like to register myself as a donor so that all of my information with medical reports are added to the database and whenever needed, the blood bank can check my reports and call me easily.
-• Input the first name and last name.
-• Input the email id.
-• Input a password (at least 6 characters).
-• Input address and phone number.
-• Input the image of medical reports (png/jpg).
-• Verify via sending code to mail address.
+* As a donor I would like to register myself as a donor so that all of my information with medical reports are added to the database and whenever needed, the blood bank can check my reports and call me easily.
+* • Input the first name and last name.
+* • Input the email id.
+* • Input a password (at least 6 characters).
+* • Input address and phone number.
+* • Input the image of medical reports (png/jpg).
+* • Verify via sending code to mail address.
 
 **# Patient Registration:**
-As a patient I would like to register myself as a patient so that all of my information with medical reports are added to the database. So whenever I will need blood, my information are available for further procedures and also I can check my reports, bills etc.
-• Input the first name and last name.
-• Input the email id.
-• Input a password (at least 6 characters).
-• Input address and phone number.
-• Input the image of medical reports (png/jpg).
-• Verify via sending code to mail address.
+* As a patient I would like to register myself as a patient so that all of my information with medical reports are added to the database. So whenever I will need blood, my information are available for further procedures and also I can check my reports, bills etc.
+* • Input the first name and last name.
+* • Input the email id.
+* • Input a password (at least 6 characters).
+* • Input address and phone number.
+* • Input the image of medical reports (png/jpg).
+* • Verify via sending code to mail address.
 
 **# Donor login: **
 As a donor I would like to login to my account so that I can see all my previous donations and future donation dates.
