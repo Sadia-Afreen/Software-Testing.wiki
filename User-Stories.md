@@ -1,39 +1,38 @@
 ****# Donor Registration:****
-* As a donor I would like to register myself as a donor so that all of my information with medical reports are added to the database and whenever needed, the blood bank can check my reports and call me easily.
-* • Input the first name and last name.
-* • Input the email id.
-* • Input a password (at least 6 characters).
-* • Input address and phone number.
-* • Input the image of medical reports (png/jpg).
-* • Verify via sending code to mail address.
+As a donor I would like to register myself as a donor so that all of my information with medical reports are added to the database and whenever needed, the blood bank can check my reports and call me easily.
+*  Input the first name and last name.
+*  Input the email id.
+*  Input a password (at least 6 characters).
+*  Input address and phone number.
+*  Input the image of medical reports (png/jpg).
+*  Verify via sending code to mail address.
 
 **# Patient Registration:**
-* As a patient I would like to register myself as a patient so that all of my information with medical reports are added to the database. So whenever I will need blood, my information are available for further procedures and also I can check my reports, bills etc.
-* • Input the first name and last name.
-* • Input the email id.
-* • Input a password (at least 6 characters).
-* • Input address and phone number.
-* • Input the image of medical reports (png/jpg).
-* • Verify via sending code to mail address.
+As a patient I would like to register myself as a patient so that all of my information with medical reports are added to the database. So whenever I will need blood, my information are available for further procedures and also I can check my reports, bills etc.
+*  Input the first name and last name.
+*  Input the email id.
+*  Input a password (at least 6 characters).
+*  Input address and phone number.
+*  Input the image of medical reports (png/jpg).
+*  Verify via sending code to mail address.
 
 **# Donor login: **
 As a donor I would like to login to my account so that I can see all my previous donations and future donation dates.
-•	Verify that I enter the right username and password.
-•	Verify that one time pad (OTP) is generated each time during login.
-•	Verify that the same device is used for login.
-•	Verify that if wrong password or username is given for three times then the account is suspended for further verification.
-•	Verify that if the login location is same or not.
-•	Verify that if the person is logged in after a long time, then a confirmation mail will be sent.
-
+* Verify that I enter the right username and password.
+* Verify that one time pad (OTP) is generated each time during login.
+* Verify that the same device is used for login.
+* Verify that if wrong password or username is given for three times then the account is suspended for further verification.
+* Verify that if the login location is same or not.
+* Verify that if the person is logged in after a long time, then a confirmation mail will be sent.
 
 **# Patient login:**
 As a patient I would like to login to my account so that I can see all my previous blood purchase bills , blood reports and available donor near me.
-•	Verify that I enter the right username and password.
-•	Verify that one time pad (OTP) is generated each time during login.
-•	Verify that the same device is used for login.
-•	Verify that if wrong password or username is given for three times then the account is suspended for further verification.
-•	Verify that if the login location is same or not.
-•	Verify that if the person is logged in after a long time, then a confirmation mail will be sent.
+* Verify that I enter the right username and password.
+* Verify that one time pad (OTP) is generated each time during login.
+* Verify that the same device is used for login.
+* Verify that if wrong password or username is given for three times then the account is suspended for further verification.
+* Verify that if the login location is same or not.
+* Verify that if the person is logged in after a long time, then a confirmation mail will be sent.
 
 
 **# Blood cross match and Report generation:**
