@@ -16,7 +16,7 @@ As a patient I would like to register myself as a patient so that all of my info
 *  Input the image of medical reports (png/jpg).
 *  Verify via sending code to mail address.
 
-**# Donor login: **
+**# Donor login:**
 As a donor I would like to login to my account so that I can see all my previous donations and future donation dates.
 * Verify that I enter the right username and password.
 * Verify that one time pad (OTP) is generated each time during login.
