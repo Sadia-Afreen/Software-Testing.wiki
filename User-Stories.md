@@ -7,9 +7,23 @@ As a patient I would like to register myself as a patient so that all of my info
 
 **# Donor login: **
 As a donor I would like to login to my account so that I can see all my previous donations and future donation dates.
+•	Verify that I enter the right username and password.
+•	Verify that one time pad (OTP) is generated each time during login.
+•	Verify that the same device is used for login.
+•	Verify that if wrong password or username is given for three times then the account is suspended for further verification.
+•	Verify that if the login location is same or not.
+•	Verify that if the person is logged in after a long time, then a confirmation mail will be sent.
+
 
 **# Patient login:**
 As a patient I would like to login to my account so that I can see all my previous blood purchase bills , blood reports and available donor near me.
+•	Verify that I enter the right username and password.
+•	Verify that one time pad (OTP) is generated each time during login.
+•	Verify that the same device is used for login.
+•	Verify that if wrong password or username is given for three times then the account is suspended for further verification.
+•	Verify that if the login location is same or not.
+•	Verify that if the person is logged in after a long time, then a confirmation mail will be sent.
+
 
 **# Blood cross match and Report generation:**
 As a patient, I would prefer to have cross match test before blood transfusion to check for harmful  interactions  to blood materials  in patient’s  body so that could  learn if patient  is compatible with donor’s blood. The system makes sure the blood cross matching is done and it is safe for transfusion. The result of the crosshatch can be for example, no cell clumping or hemolysis, no agglutination should be observed and so on. After that a medical report is given which can be downloaded and printed or received by own. 
