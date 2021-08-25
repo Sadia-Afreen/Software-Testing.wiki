@@ -4,8 +4,8 @@
 **Start Time:** 10:00 am   
 **End Time:** 10:45 am
 
-Decisions
----------
+## **Decisions**
+
 * PHP programming language is selected for the project.
 * Laravel is selected as a framework.  
 	                                     
