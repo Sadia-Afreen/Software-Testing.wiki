@@ -36,21 +36,32 @@ As a patient I would like to login to my account so that I can see all my previo
 
 
 **# Blood cross match and Report generation:**
-As a patient, I would prefer to have cross match test before blood transfusion to check for harmful  interactions  to blood materials  in patient’s  body so that could  learn if patient  is compatible with donor’s blood. The system makes sure the blood cross matching is done and it is safe for transfusion. The result of the crosshatch can be for example, no cell clumping or hemolysis, no agglutination should be observed and so on. After that a medical report is given which can be downloaded and printed or received by own. 
+As a patient, I would prefer to have cross match test before blood transfusion to check for harmful  interactions  to blood materials  in patient’s  body so that could  learn if patient  is compatible with donor’s blood. After that a medical report is given which can be downloaded and printed or received by own.  
+* Both patient and donor must be registered and verified.
+* Patient’s and Donor's blood sample in the disposable syringe is taken.  
+* Some particular tests are being done for cross match by doctor.  
+* The result of the crosshatch will be for example no cell clumping or hemolysis should be seen, no agglutination should be observed and so on. 
+* The system makes sure the blood cross matching is done and it is safe for transfusion.  
+* Both must wait until the test report comes.  
+* No blood transfusion is done if there is some unusual in report.
+* No test will be done for unregistered donor, patient. 
 
-**# Periodic subscription for blood: **
-As a customer, I would like to have a feature called Subscription for blood which is actually an   arrangement   for   providing   or   receiving   blood   transfusion   service   in   a   continuing   or periodic nature on a prepayment plan that is very helpful for the users who need blood frequently for example  patients of anemia, sickle cell disease, hemophilia, cancer, or kidney disease. With the subscription, user is notified about the availability of blood on times according to the prescribed duration of transfusion so that user gets rid of the hassle of searching blood routinely.
+**# Periodic subscription for blood:**
+As a customer, I would like to have a feature called Subscription for blood which is actually an arrangement for providing or receiving   blood   transfusion   service   in   a   continuing   or periodic nature on a prepayment plan for the users who need blood frequently for example  patients of anemia, sickle cell disease, hemophilia, cancer, or kidney disease so that user gets rid of the hassle of searching blood routinely.  
+* User have to  
+* User is notified about the availability of blood on times according to the prescribed duration of transfusion.   
+* 
 
-**# Inventory and stock management : **
+**# Inventory and stock management :**
 As a user  I  would like to get search  and notify option where I can search for a particular blood group to find out the stock information and  get notification if the quantity of any particular blood group goes very low. In case of emergency I can easily find out from the database if needed group of blood is available in proper amount, then will do the further formalities and save time. 
 
 **# Discarding of expired unsuitable  blood :**
 As a user  I  would like to get a feature so that I as well the staff will be notified before 2 days the blood gets expired. This helps to reduce the unsuitable blood at the proper time by giving reminder before 2 days. This ensures a secure system and helps  us to put trust in the system.
 
-**# Connect with other blood bank and hospital **:
+**# Connect with other blood bank and hospital:**
 As a user, I would like to use this feature. Because, I can search blood for particular patients in their critical situation. It can help us to find blood within time. blood banks collect blood and separate it into its various components so they can be used most effectively according to the needs of the patient. On the other hand, hospital also plays an important role in patient care. Transfusion-related errors have serious consequence for patients, including death. Proper identification of the patient and blood products is critical in avoiding such transfusion-related reactions. 
 
-**# Safe Delivery of blood :** 
+**# Safe Delivery of blood:** 
  as a user, I get help in this feature. safe delivery of blood is a most important part for users. In this feature, the delivery procedure must be recorded. Like Blood bank or any hospital can deliver blood timely without any problem.  So, I can easily find out the database of the procedure of safe delivery and it also helps us to find blood timely. when blood is issued from the blood bank, the time of issue must always be recorded. Blood should be issued in a cold box or insulated carrier which will keep the temperature under +10 °C. a carrier that will keep the temperature at between +20°C and +24 °C.so, Customers can get blood according to their needs
 
 **# Stuff Management:** 
