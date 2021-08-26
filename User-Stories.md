@@ -47,10 +47,11 @@ As a patient, I would prefer to have cross match test before blood transfusion t
 * No test will be done for unregistered donor, patient. 
 
 **# Periodic subscription for blood:**
-As a customer, I would like to have a feature called Subscription for blood which is actually an arrangement for providing or receiving   blood   transfusion   service   in   a   continuing   or periodic nature on a prepayment plan for the users who need blood frequently for example  patients of anemia, sickle cell disease, hemophilia, cancer, or kidney disease so that user gets rid of the hassle of searching blood routinely.  
-* User have to  
-* User is notified about the availability of blood on times according to the prescribed duration of transfusion.   
-* 
+As a customer, I would like to have a feature called Subscription for blood which is actually an arrangement for providing or receiving   blood   transfusion   service   in   a   continuing   or periodic nature for the users who need blood frequently for example  patients of anemia, sickle cell disease, hemophilia, cancer, or kidney disease so that user gets rid of the hassle of searching blood routinely.  
+* User must be registered and verified.
+* User have to mention specifically about the disease, blood groups and the time interval for transfusion. 
+* User is notified about the availability of blood before 2/3 days of the prescribed time duration of transfusion.   
+* User is informed before time arrives if there is not sufficient blood.  
 
 **# Inventory and stock management :**
 As a user  I  would like to get search  and notify option where I can search for a particular blood group to find out the stock information and  get notification if the quantity of any particular blood group goes very low. In case of emergency I can easily find out from the database if needed group of blood is available in proper amount, then will do the further formalities and save time. 
