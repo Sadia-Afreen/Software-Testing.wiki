@@ -84,7 +84,7 @@ As a user I would like to get a feature so that I will be notified before 2 days
 * Further if any specific group of blood didn’t find any user, then system will forward the notification to the authority to forward the blood to the 
  medical laboratory if pathologists need it for their examination purpose. 
 
-# Stuff Management:
+**# Stuff Management:**
 An admin can simply log in where he/she can manage the details of all available records. Stuffs are
 also able to see their shift and work place details.
 * An admin can see the personal details of the stuffs.
@@ -94,7 +94,7 @@ also able to see their shift and work place details.
 * By login to their website stuffs would be able to see their work sector, work time, break
 time.
 
-# Blood sales and purchase details:
+**# Blood sales and purchase details:**
 As a admin I would be able to see the blood stock, available blood group and amount cost etc.
 * An admin can see the available blood stock.
 * Admin would be able to see the buyers details that purchase or donate blood from their
