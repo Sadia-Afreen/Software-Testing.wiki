@@ -112,12 +112,6 @@ As a user, I would like to use this feature. Because, I can search blood for par
 **# Safe Delivery of blood:** 
  as a user, I get help in this feature. safe delivery of blood is a most important part for users. In this feature, the delivery procedure must be recorded. Like Blood bank or any hospital can deliver blood timely without any problem.  So, I can easily find out the database of the procedure of safe delivery and it also helps us to find blood timely. when blood is issued from the blood bank, the time of issue must always be recorded. Blood should be issued in a cold box or insulated carrier which will keep the temperature under +10 °C. a carrier that will keep the temperature at between +20°C and +24 °C.so, Customers can get blood according to their needs
 
-**# Stuff Management:** 
-As a admin I  would like to add stuff management system in the database of the stuffs working in the blood bank. The database stores the necessary information such as name, id, work sector, salary, attendance, working period etc. The stuffs are very important part of any organization. To maintain the administration and security, it is necessary to collect and update the stuff database. 
-
-**#  Blood sales and purchase details :**
-As a admin I would like to add this feature of this specification of blood sales and purchase details  so that both the administration and users can know the blood stock and cost details.  The necessary information which are needed to know for these features are blood group, contact number ,cost, name etc.
-
 **# Blood Camp Organizing:**
 As a camp organizer I would like to have the access to add or create new event. It should include all the details of the events like date, venue, and time. There should be option to view the upcoming as well as past events to plan the further events accordingly. The Organizer could create user’s account and save the id to the database. I should be able to upload donor’s card. 
 
