@@ -54,10 +54,32 @@ As a customer, I would like to have a feature called Subscription for blood whic
 * User is informed before time arrives if there is not sufficient blood.  
 
 **# Inventory and stock management :**
-As a user  I  would like to get search  and notify option where I can search for a particular blood group to find out the stock information and  get notification if the quantity of any particular blood group goes very low. In case of emergency I can easily find out from the database if needed group of blood is available in proper amount, then will do the further formalities and save time. 
+As a user I would like to get a feature so that I can search for a particular blood group and get notification about the quantity updates of specific blood group.
+**Confirmation:**
+• Users must put the name of blood.
+• Users can select suggested blood group if he/she doesnot know the specific name.
+• Users must turn on the get notify option beside specific blood group.
+• Users must choose the notification option by how he will get the notification, through mobile message or email.
+• User must have saved the specific blood group if he/she needs updates of it within next few days. By that user will get recommendation about the 
+ blood.
+• If user didn’t get any notification, user can complain his report on complain tab, system will forward it to the proper authority.
+• If any blood group has over stock, then system will notify the authority to donate that specific group of blood to other blood bank.
+• If any blood group has low limit of stock, then system will recommend to the donor to donate if he/she  able to donate
+
 
 **# Discarding of expired unsuitable  blood :**
-As a user  I  would like to get a feature so that I as well the staff will be notified before 2 days the blood gets expired. This helps to reduce the unsuitable blood at the proper time by giving reminder before 2 days. This ensures a secure system and helps  us to put trust in the system.
+As a user I would like to get a feature so that I will be notified before 2 days any blood gets expired.
+ 
+**Confirmation:**
+• Users must have turn on notification of alert option.
+• Users must choose the notification option by how he will get the alert notification, through mobile message or email.
+• If any specific group of blood didn’t find any user before a day it gets expired, then system will forward the notification to the authority to 
+ alert other blood bank if they have any user.
+• If any specific group of blood get discarded soon, then system will notify/suggest donor to donate that specific group of fresh blood if he/she suitably able to donate. 
+• Any user can recommend any suggestion about that specific blood on the comment tab.
+• Further if any specific group of blood didn’t find any user, then system will forward the notification to the authority to forward the blood to the medical laboratory if pathologists need it for their examination purpose. 
+
+
 
 **# Connect with other blood bank and hospital:**
 As a user, I would like to use this feature. Because, I can search blood for particular patients in their critical situation. It can help us to find blood within time. blood banks collect blood and separate it into its various components so they can be used most effectively according to the needs of the patient. On the other hand, hospital also plays an important role in patient care. Transfusion-related errors have serious consequence for patients, including death. Proper identification of the patient and blood products is critical in avoiding such transfusion-related reactions. 
