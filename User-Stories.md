@@ -58,10 +58,10 @@ As a user I would like to get a feature so that I can search for a particular bl
 
 
 **Confirmation:**  
-* Users must put the name of blood.
-* Users can select suggested blood group if he/she doesnot know the specific name.
-* Users must turn on the get notify option beside specific blood group.
-* Users must choose the notification option by how he will get the notification, through mobile message or email.
+* User must put the name of the specific blood group that he required.
+* User can select suggested blood group if he/she doesnot know the specific name.
+* User must turn on the notify option beside specific blood group.
+* User must choose the notification option by how he will get the notification, through mobile message or email.
 * User must have saved the specific blood group if he/she needs updates of it within next few days. By that user will get recommendation about the 
  blood.
 * If user didn’t get any notification, user can complain his report on complain tab, system will forward it to the proper authority.
@@ -71,14 +71,12 @@ As a user I would like to get a feature so that I can search for a particular bl
 
 **# Discarding of expired unsuitable  blood :**
 As a user I would like to get a feature so that I will be notified before 2 days any blood gets expired.
-
-
  
 **Confirmation:**
 
 
-* Users must have turn on notification of alert option.
-* Users must choose the notification option by how he will get the alert notification, through mobile message or email.
+* User must have turn on notification of alert option.
+* User must choose the notification option by how he will get the alert notification, through mobile message or email.
 * If any specific group of blood didn’t find any user before a day it gets expired, then system will forward the notification to the authority to 
  alert other blood bank if they have any user.
 * If any specific group of blood get discarded soon, then system will notify/suggest donor to donate that specific group of fresh blood if he/she suitably able to donate. 
