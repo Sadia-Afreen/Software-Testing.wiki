@@ -74,7 +74,6 @@ As a user I would like to get a feature so that I will be notified before 2 days
  
 **Confirmation:**
 
-
 * User must have turn on notification of alert option.
 * User must choose the notification option by how he will get the alert notification, through mobile message or email.
 * If any specific group of blood didn’t find any user before a day it gets expired, then system will forward the notification to the authority to 
