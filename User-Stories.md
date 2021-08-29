@@ -55,6 +55,8 @@ As a customer, I would like to have a feature called Subscription for blood whic
 
 **# Inventory and stock management :**
 As a user I would like to get a feature so that I can search for a particular blood group and get notification about the quantity updates of specific blood group.
+
+
 **Confirmation:**  
 * Users must put the name of blood.
 * Users can select suggested blood group if he/she doesnot know the specific name.
