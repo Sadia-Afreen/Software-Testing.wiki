@@ -16,12 +16,12 @@ Constants are usually defined on a module level and start with a letter or under
 To create a constant, use the define() function:<br>
 define(name, value, case-insensitive)
 
-_Examples:_ <br>
+<h4>Example:</h4>
 define("GREETING", "Hello World!", true);
 ### Method Name:
 A user-defined function declaration starts with the word function. A function name must start with a letter or an underscore. Function names are not case-sensitive.
 
-_Example:_<br>
+<h4>Example:</h4>
 function writeMsg() { <br>
   echo "Hello world!"; <br>
 }<br>
@@ -30,13 +30,13 @@ writeMsg();
 ### Class & Objects:
 A class is defined by using the class keyword, followed by the name of the class and a pair of curly braces ({}). All its properties and methods go inside the braces.
 
-_Example:_ <br>
+<h4>Example:</h4>
 class Parent { <br>
   // code <br>
 }<br>
 Objects of a class are created using the new keyword.
 
-_Example:_<br>
+<h4>Example:</h4>
 class Fruit {<br>
   public $name;<br>
   public $color;<br>
@@ -55,7 +55,7 @@ echo $apple->get_name();
 ### Exception Names:
 The throw statement allows a user defined function or method to throw an exception. When an exception is thrown, the code following it will not be executed. the try...catch statement is used to catch exceptions and continue the process.
 
-_Example:_<br>
+<h4>Example:</h4>
 try {<br>
   code that can throw exceptions<br>
 } catch(Exception $e) {<br>
