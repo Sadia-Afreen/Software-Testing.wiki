@@ -11,13 +11,15 @@
 $string = "First PHP";<br>
 $a = 2;<br>
 $b = 2.5;
+
 ### Constants Name:
 Constants are usually defined on a module level and start with a letter or underscore.
 To create a constant, use the define() function:<br>
 define(name, value, case-insensitive)
 
 <h4>Example:</h4>
-define("GREETING", "Hello World!", true);
+define("GREETING", "Hello World!", true)
+
 ### Method Name:
 A user-defined function declaration starts with the word function. A function name must start with a letter or an underscore. Function names are not case-sensitive.
 
@@ -35,7 +37,6 @@ class Parent { <br>
   // code <br>
 }<br>
 Objects of a class are created using the new keyword.
-
 <h4>Example:</h4>
 class Fruit {<br>
   public $name;<br>
