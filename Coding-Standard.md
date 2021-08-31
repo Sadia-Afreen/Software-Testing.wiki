@@ -1,0 +1,70 @@
+# Coding Standard: (PHP)
+### Naming Conventions:
+### Variable Name:
+* Variable name starts with the $ sign, followed by the name of the variable
+* A variable name must start with a letter or the underscore character
+* A variable name cannot start with a number
+* A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ )
+* Variable names are case-sensitive ($age and $AGE are two different variables)
+
+_Example:_<br>
+$string = "First PHP";<br>
+$a = 2;<br>
+$b = 2.5;
+### Constants Name:
+Constants are usually defined on a module level and start with a letter or underscore.
+To create a constant, use the define() function:<br>
+define(name, value, case-insensitive)
+
+_Examples:_ <br>
+define("GREETING", "Hello World!", true);
+### Method Name:
+A user-defined function declaration starts with the word function. A function name must start with a letter or an underscore. Function names are not case-sensitive.
+
+_Example:_<br>
+function writeMsg() { <br>
+  echo "Hello world!"; <br>
+}<br>
+writeMsg();
+
+### Class & Objects:
+A class is defined by using the class keyword, followed by the name of the class and a pair of curly braces ({}). All its properties and methods go inside the braces.
+
+_Example:_ <br>
+class Parent { <br>
+  // code <br>
+}<br>
+Objects of a class are created using the new keyword.
+
+_Example:_<br>
+class Fruit {<br>
+  public $name;<br>
+  public $color;<br>
+
+  function set_name($name) {<br>
+    $this->name = $name;<br>
+  }<br>
+  function get_name() {<br>
+    return $this->name;<br>
+  }<br>
+}<br>
+
+$apple = new Fruit();<br>
+$apple->set_name('Apple');<br>
+echo $apple->get_name();
+### Exception Names:
+The throw statement allows a user defined function or method to throw an exception. When an exception is thrown, the code following it will not be executed. the try...catch statement is used to catch exceptions and continue the process.
+
+_Example:_<br>
+try {<br>
+  code that can throw exceptions<br>
+} catch(Exception $e) {<br>
+  code that runs when an exception is caught<br>
+}
+
+
+
+
+
+
+
