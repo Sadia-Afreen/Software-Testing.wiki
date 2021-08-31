@@ -1,4 +1,4 @@
-**Date/Location:** 31-Aug-2021, Slack.  
+**Date/Location:** 28-Aug-2021, Slack.  
   
 ## Information Updates/Reminders:  
 * Work on Documentation selection and coding standard selection.  
