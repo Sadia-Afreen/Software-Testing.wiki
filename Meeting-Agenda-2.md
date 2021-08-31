@@ -1,7 +1,7 @@
 **Date/Location:** 28-Aug-2021, Slack.  
   
 ## Information Updates/Reminders:  
-* Work on Documentation selection and coding standard selection.  
+* Work on Documentation tool selection and Coding standard selection.  
   
 ## Decisions Needed:  
 * Decision about the Coding Standard that the team will be using in the project.  
