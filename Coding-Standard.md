@@ -7,7 +7,7 @@
 * A variable name can only contain alpha-numeric characters and underscores (A-z, 0-9, and _ )
 * Variable names are case-sensitive ($age and $AGE are two different variables)
 
-_Example:_<br>
+<h4>Example:</h4>
 $string = "First PHP";<br>
 $a = 2;<br>
 $b = 2.5;
