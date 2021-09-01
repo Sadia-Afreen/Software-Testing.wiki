@@ -107,10 +107,23 @@ blood bank website.
 
 
 **# Connect with other blood bank and hospital:**
-As a user, I would like to use this feature. Because, I can search blood for particular patients in their critical situation. It can help us to find blood within time. blood banks collect blood and separate it into its various components so they can be used most effectively according to the needs of the patient. On the other hand, hospital also plays an important role in patient care. Transfusion-related errors have serious consequence for patients, including death. Proper identification of the patient and blood products is critical in avoiding such transfusion-related reactions. 
+As a user, I would like to use this feature. Because, I can search blood for particular patients in their critical situation. It can help us to find blood within time.
+*He/she must registration through email, phone number in the blood bank as a user. user can apply for specific blood group in critical situation. 
+*If the applicable blood group  isn’t available in blood bank, then the user get notification.
+*User must call  for blood  in urgent situation. 
+* If user cannot get any notification via email then he/she can complain.
+*If  the specific blood is available then user gets confirmation notification.
+*User can also rated the the service of blood bank. 
+*User must notify about few blood bank that, which blood bank or hospital are capable to send specific blood on urgent.
 
 **# Safe Delivery of blood:** 
- as a user, I get help in this feature. safe delivery of blood is a most important part for users. In this feature, the delivery procedure must be recorded. Like Blood bank or any hospital can deliver blood timely without any problem.  So, I can easily find out the database of the procedure of safe delivery and it also helps us to find blood timely. when blood is issued from the blood bank, the time of issue must always be recorded. Blood should be issued in a cold box or insulated carrier which will keep the temperature under +10 °C. a carrier that will keep the temperature at between +20°C and +24 °C.so, Customers can get blood according to their needs
+as a user, I get help in this feature. safe delivery of blood is a most important part for users. 
+*User must know about the delivery procedure.
+*User must check time that the blood bank or hospital can deliver blood timely or not.  
+*If blood can’t reached properly then the user must complain to the authority via complain tab.
+*User must know about when blood is issued from the blood bank, the time of issue must always be recorded.
+*User must know the details of Blood, which should be issued in a cold box or insulated carrier which will keep the temperature under +10 °C. a carrier that will keep the temperature at between +20 °C and +24 °C.
+
 
 **# Blood Camp Organizing:**
 As a camp organizer I would like to have the access to add or create new event. It should include all the details of the events like date, venue, and time. There should be option to view the upcoming as well as past events to plan the further events accordingly. The Organizer could create user’s account and save the id to the database. I should be able to upload donor’s card. 
