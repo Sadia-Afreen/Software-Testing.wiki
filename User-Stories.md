@@ -117,11 +117,17 @@ As a user, I would like to use this feature. Because, I can search blood for par
 *User must notify about few blood bank that, which blood bank or hospital are capable to send specific blood on urgent.
 
 **# Safe Delivery of blood:** 
-as a user, I get help in this feature. safe delivery of blood is a most important part for users. 
+
+as a user, I get help in this feature. safe delivery of blood is a most important part for users.
+ 
 *User must know about the delivery procedure.
-*User must check time that the blood bank or hospital can deliver blood timely or not.  
+
+*User must check time that the blood bank or hospital can deliver blood timely or not.
+  
 *If blood can’t reached properly then the user must complain to the authority via complain tab.
+
 *User must know about when blood is issued from the blood bank, the time of issue must always be recorded.
+
 *User must know the details of Blood, which should be issued in a cold box or insulated carrier which will keep the temperature under +10 °C. a carrier that will keep the temperature at between +20 °C and +24 °C.
 
 
