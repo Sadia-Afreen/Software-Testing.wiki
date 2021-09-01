@@ -109,8 +109,7 @@ blood bank website.
 **# Connect with other blood bank and hospital:**
 As a user, I would like to use this feature. Because, I can search blood for particular patients in their critical situation. It can help us to find blood within time.
 
-
-*He/she must registration through email, phone number in the blood bank as a user. user can apply for specific blood group in critical situation.
+  *He/she must registration through email, phone number in the blood bank as a user. user can apply for specific blood group in critical situation.
  
 *If the applicable blood group  isn’t available in blood bank, then the user get notification.
 
