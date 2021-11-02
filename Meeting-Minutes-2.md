@@ -1,5 +1,5 @@
 **Date/Location:** 31-Aug-2021, Slack.  
-**Attendees:** Sadia Afreen (SA), Zannatul Ferdous (ZF), Rakiba Akter (RA), Ismate Jahan(IJ), Ishrar Mannan (IM), Samia Ahmed (SO), Shaznin Sultana (SS), Raisa Tahsin Taspia (RT)  
+**Attendees:** Ishrar Mannan (IM), Samia Ahmed (SO), Shaznin Sultana (SS), Raisa Tahsin Taspia (RT)  
 **Start Time:** 10.00 pm  
 **End Time:** 11.00 pm  
   
