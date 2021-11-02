@@ -7,9 +7,3 @@
 * PHP standard format for coding will be used as Coding standard for the project.(sample format is uploaded in slack and GitHub Wiki)  
 * Documentation tool PHPDoc is selected for the project.  
   
-## Actions:  
-  
-| Action | Allocated Team members | deadline |
-| :---:  |     :---:      |     :---: |
-|   | SA, ZF,IJ,RA     |    |
-|    | IM,SO,SS,RT       |    |
