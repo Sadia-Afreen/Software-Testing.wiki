@@ -5,7 +5,7 @@
   
 ## Decisions:  
 * PHP standard format for coding will be used as Coding standard for the project.(sample format is uploaded in slack and GitHub Wiki)  
-* Documentation tool “   ” is selected for the project.  
+* Documentation tool PHPDoc is selected for the project.  
   
 ## Actions:  
   
