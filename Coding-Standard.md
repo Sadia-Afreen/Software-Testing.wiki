@@ -6,15 +6,15 @@
 * Put a space after control keywords like if and for
 
 <h4>Example:</h4>
-if ($variable > n) {
-  // ...
-} else if ($variable === null) {
-  // ...
-} else {
-  // ...
-}
+if ($variable > n) { <br>
+  // ... <br>
+} else if ($variable === null) { <br>
+  // ... <br>
+} else { <br>
+  // ... <br>
+} <br>
 
-Here the brackets usage is the standard amount. Even for one line brackets should be used for clear understanding.
+Here the brackets usage is the standard amount. Even for one-line brackets should be used for clear understanding.
 
 ### Comments:
 * Use "//" comments inside function and method bodies.
