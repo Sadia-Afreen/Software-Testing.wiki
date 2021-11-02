@@ -1,4 +1,29 @@
 # Coding Standard: (PHP)
+### Spacing & Indentations:
+* Functions, Loops, Conditional statements should be properly indented
+* Maximum usage of brackets
+* Tabs are 8 characters, and thus indentations are also 8 characters.
+* Put a space after control keywords like if and for
+
+<h4>Example:</h4>
+if ($variable > n) {
+  // ...
+} else if ($variable === null) {
+  // ...
+} else {
+  // ...
+}
+
+Here the brackets usage is the standard amount. Even for one line brackets should be used for clear understanding.
+
+### Comments:
+* Use "//" comments inside function and method bodies.
+
+### Language Styles:
+* Use "<?php", not the "<?" short form. Omit the closing "?>" tag.
+* Prefer casts like (string) to casting functions like strval().
+* Prefer type checks like $v === null to type functions like is_null().
+
 ### Naming Conventions:
 ### Variable Name:
 * Variable name starts with the $ sign, followed by the name of the variable
